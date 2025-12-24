@@ -1,3 +1,13 @@
+// program to for enheritance call
+// concepts of opps
+
+
+
+
+
+
+
+
 #include <iostream>
 using namespace std;
 
